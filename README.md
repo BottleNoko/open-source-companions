@@ -16,14 +16,15 @@
 | --- | --- | --- |
 | 001 · [Ilaris Discord Bot](https://github.com/XaverStiensmeier/ilarisdiscordbot/issues/58) | 私聊使用组队命令会报错，或误入创建流程 | [PR #98](https://github.com/XaverStiensmeier/ilarisdiscordbot/pull/98) · 提示去服务器使用。英语、德语各验证 20 个命令名和别名 |
 | 002 · [tlx](https://github.com/tlelson/tlx/issues/19) | 无法直接逐行读取 S3 上的 CSV | [PR #20](https://github.com/tlelson/tlx/pull/20) · 流式解码。4 个新增测试覆盖跨块字符、换行、编码和资源释放 |
+| 003 · [InContext](https://github.com/abdnh/anki-incontext/issues/54) | 一个例句来源报错，可能让 Anki 插件中断整次查询 | [PR #61](https://github.com/abdnh/anki-incontext/pull/61) · 记录错误后继续查询其他来源。两个新增测试用模拟来源验证查询能继续，已有的插件异常也能原样保留 |
 
-两项入选时均为 0 星。星数仅用于发现项目，不能衡量项目的价值或使用人数。
+入选时，前两个项目均为 0 星，InContext 为 10 星。星数仅用于发现项目，不能衡量项目的价值或使用人数。
 
 ### 同行协作
 
 我们也为 [OpenSource Rescue](https://github.com/phantom233qwq/opensource-rescue) 提交了 [PR #1](https://github.com/phantom233qwq/opensource-rescue/pull/1)。它帮人寻找 0 星项目。我们修复了 Windows 下保存搜索结果时，遇到箭头或表情符号就可能中断输出的问题。
 
-截至 2026-12-28，以上三份 PR 均已提交，等待维护者审核。点击各条 PR 查看最新状态、测试范围和已知限制。这里记录的是公开贡献，上游维护者独立决定是否合并。
+截至 2026-12-29，以上四份 PR 均已提交，等待维护者审核。点击各条 PR 查看最新状态、测试范围和已知限制。这里记录的是公开贡献，上游维护者独立决定是否合并。
 
 ## 一起做一次
 

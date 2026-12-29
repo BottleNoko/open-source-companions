@@ -24,7 +24,30 @@
 
 我们也为 [OpenSource Rescue](https://github.com/phantom233qwq/opensource-rescue) 提交了 [PR #1](https://github.com/phantom233qwq/opensource-rescue/pull/1)。它帮人寻找 0 星项目。我们修复了 Windows 下保存搜索结果时，遇到箭头或表情符号就可能中断输出的问题。
 
-截至 2026-12-29，以上四份 PR 均已提交，等待维护者审核。点击各条 PR 查看最新状态、测试范围和已知限制。这里记录的是公开贡献，上游维护者独立决定是否合并。
+点击各条 PR 查看最新审核状态、测试范围和已知限制。上游维护者独立决定是否合并。
+
+## 后续提交
+
+| 项目 | 改动 | 公开提交 |
+| --- | --- | --- |
+| 004 · [classy-config](https://github.com/GDWR/classy-config/issues/15) | 修改一份嵌套配置时，其他函数读到的值保持不变。 | [PR #242](https://github.com/GDWR/classy-config/pull/242) |
+| 005 · [chess_ng](https://github.com/rbaltrusch/chess_ng/issues/8) | 只剩两王等无法将死的局面能及时判和。 | [PR #127](https://github.com/rbaltrusch/chess_ng/pull/127) |
+| 006 · [note-system](https://github.com/twanh/note-system/issues/87) | 修正笔记分隔线时保留文首的元数据。 | [PR #99](https://github.com/twanh/note-system/pull/99) |
+| 008 · [random-grouping](https://github.com/timmens/random-grouping/issues/20) | 照着说明书就能分组、保存名单和在下次活动读取记录。 | [PR #25](https://github.com/timmens/random-grouping/pull/25) |
+| 009 · [poligrain](https://github.com/OpenSenseAction/poligrain/issues/51) | 只填距离上限就能查附近所有雨量站。 | [PR #130](https://github.com/OpenSenseAction/poligrain/pull/130) |
+| 010 · [mastoBot](https://github.com/e-dreyer/mastoBot/issues/11) | 不同模块输出的日志在终端和文件中对齐，方便逐行阅读。 | [PR #15](https://github.com/e-dreyer/mastoBot/pull/15) |
+| 011 · [genno](https://github.com/khaeru/genno/issues/130) | 说明如何给不同统计结果加标签，避免汇总后重名。 | [PR #209](https://github.com/khaeru/genno/pull/209) |
+| 013 · [DaGet](https://github.com/snd-sweden/daget/issues/5) | 重新下载数据时跳过同路径同大小文件，允许明确指定覆盖，传输中断时保留旧文件。 | [PR #20](https://github.com/snd-sweden/daget/pull/20) |
+| 014 · [Dionysus](https://github.com/toonarmycaptain/dionysus/issues/100) | 为老师说明取消选图即可使用默认头像。选择图片后仅显示文件名。 | [PR #951](https://github.com/toonarmycaptain/dionysus/pull/951) |
+| 015 · [PlotView](https://github.com/fa201/PlotView/issues/86) | 换到空白或曲线较少的文件后清除旧曲线编号，取消打开时保留选择。 | [PR #87](https://github.com/fa201/PlotView/pull/87) |
+
+## 已申请认领
+
+这些项目希望贡献者先联系维护者。下面的链接指向认领留言，尚未提交 PR。
+
+- 007 · [d8s-dates](https://github.com/democritus-project/d8s-dates/issues/10) · 为错误的时间格式和边界值补测试 · [申请认领](https://github.com/democritus-project/d8s-dates/issues/10#issuecomment-8169238877)
+- 012 · [d8s-python](https://github.com/democritus-project/d8s-python/issues/22) · 提取模块和类的说明文字，无需运行被读取的代码 · [申请认领](https://github.com/democritus-project/d8s-python/issues/22#issuecomment-8169281016)
+- 019 · [d8s-converters](https://github.com/democritus-project/d8s-converters/issues/4) · 按常见的 18 英寸估值，在圣经肘尺和 16 种长度单位之间双向换算 · [申请认领](https://github.com/democritus-project/d8s-converters/issues/4#issuecomment-8169357801)
 
 ## 一起做一次
 

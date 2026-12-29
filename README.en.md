@@ -22,7 +22,30 @@ When selected, the first two projects had zero stars and InContext had 10. Star 
 
 We also contributed [PR #1](https://github.com/phantom233qwq/opensource-rescue/pull/1) to [OpenSource Rescue](https://github.com/phantom233qwq/opensource-rescue), a tool for finding zero-star projects. The patch keeps Windows output redirection working when a result contains characters the output encoding cannot represent.
 
-All four PRs were open on 2026-12-29. Follow the links for current status, test results and limitations. Each upstream maintainer decides whether to merge.
+Each link shows the latest review status, test results and limitations. Upstream maintainers decide whether to merge.
+
+## More pull requests
+
+| Project | Proposed change | Pull request |
+| --- | --- | --- |
+| 004 · [classy-config](https://github.com/GDWR/classy-config/issues/15) | Isolate nested configuration values between lookups | [PR #242](https://github.com/GDWR/classy-config/pull/242) |
+| 005 · [chess_ng](https://github.com/rbaltrusch/chess_ng/issues/8) | Detect insufficient material before search and after captures | [PR #127](https://github.com/rbaltrusch/chess_ng/pull/127) |
+| 006 · [note-system](https://github.com/twanh/note-system/issues/87) | Keep YAML frontmatter delimiters out of separator fixes | [PR #99](https://github.com/twanh/note-system/pull/99) |
+| 008 · [random-grouping](https://github.com/timmens/random-grouping/issues/20) | Document create_matching with runnable CSV examples | [PR #25](https://github.com/timmens/random-grouping/pull/25) |
+| 009 · [poligrain](https://github.com/OpenSenseAction/poligrain/issues/51) | Default n_closest to the number of candidate points | [PR #130](https://github.com/OpenSenseAction/poligrain/pull/130) |
+| 010 · [mastoBot](https://github.com/e-dreyer/mastoBot/issues/11) | Align the combined module and function in log messages | [PR #15](https://github.com/e-dreyer/mastoBot/pull/15) |
+| 011 · [genno](https://github.com/khaeru/genno/issues/130) | Document how distinct tags prevent collisions between reduced keys | [PR #209](https://github.com/khaeru/genno/pull/209) |
+| 013 · [DaGet](https://github.com/snd-sweden/daget/issues/5) | Reuse matching downloads without overwriting unrelated files | [PR #20](https://github.com/snd-sweden/daget/pull/20) |
+| 014 · [Dionysus](https://github.com/toonarmycaptain/dionysus/issues/100) | Explain how to use the default avatar when choosing a PNG | [PR #951](https://github.com/toonarmycaptain/dionysus/pull/951) |
+| 015 · [PlotView](https://github.com/fa201/PlotView/issues/86) | Clear stale curve IDs when loading another session | [PR #87](https://github.com/fa201/PlotView/pull/87) |
+
+## Assignment requests
+
+These projects ask contributors to request assignment first. The links below lead to issue comments.
+
+- 007 · [d8s-dates](https://github.com/democritus-project/d8s-dates/issues/10) · Test invalid time inputs · [Assignment request](https://github.com/democritus-project/d8s-dates/issues/10#issuecomment-8169238877)
+- 012 · [d8s-python](https://github.com/democritus-project/d8s-python/issues/22) · Read class and module docstrings without running source code · [Assignment request](https://github.com/democritus-project/d8s-python/issues/22#issuecomment-8169281016)
+- 019 · [d8s-converters](https://github.com/democritus-project/d8s-converters/issues/4) · Convert biblical cubits to other distance units · [Assignment request](https://github.com/democritus-project/d8s-converters/issues/4#issuecomment-8169357801)
 
 ## Join in
 
